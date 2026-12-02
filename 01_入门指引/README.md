@@ -635,6 +635,7 @@ Level 5 ───────▶ 完全自动化（任何条件下无需人类�
 - [Stanford HumanPlus](https://humanoid-ai.github.io/)
 - [Figure AI](https://figure.ai/)
 - [HuggingFace LeRobot](https://huggingface.co/lerobot)
+- [BotsTest](https://botstest.com/) — 查阅带来源链接的机器人规格，按主题发现具身智能模型、数据集与评测基准。
 - [Isaac Lab](https://isaac-sim.github.io/IsaacLab/)
 
 ---
